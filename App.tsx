@@ -162,7 +162,7 @@ export default function App() {
                     resetPasswordState();
                   }}
                   >
-                    <Text style={styles.secondaryBtn}>Reset</Text>
+                    <Text style={styles.secondaryBtnTxt}>Reset</Text>
                   </TouchableOpacity>
                 </View>
                 </>
@@ -252,6 +252,8 @@ const styles = StyleSheet.create({
   },
   secondaryBtnTxt: {
     textAlign: 'center',
+    paddingTop: 5,
+    fontWeight: '700',
   },
   card: {
     padding: 12,
